@@ -21,7 +21,7 @@
     <p class="date">Effective November 29, 2026</p>
     <p>Web Language Simulator changes the language preference exposed to web pages in a Chrome tab. If you enable all-websites mode, it applies the same preference to supported HTTP and HTTPS pages in Chrome.</p>
     <h2>What the extension stores</h2>
-    <p>Chrome stores your most recently selected language and any active all-websites language preference in local extension storage. While a tab-specific setting is active, Chrome stores its tab identifier, selected language, and script registration identifier in session storage. Chrome also maintains the script registration and temporary network rule needed to apply the all-websites preference.</p>
+    <p>Chrome stores your most recently selected language and any active all-websites language preference in local extension storage. While a tab-specific setting is active, Chrome stores its tab identifier, selected language, and script registration identifier in session storage. Chrome also maintains the script registration and network rules needed to apply the all-websites preference. That preference remains in effect after Chrome restarts until you restore defaults or apply a different language.</p>
     <h2>What websites receive</h2>
     <p>Sites in the selected scope can read the specified language through browser JavaScript APIs. When an applicable HTTP request is sent, the destination website receives the chosen language and language fallbacks in the standard Accept-Language header. This is how the extension tells the website which language you prefer. The extension sends no language settings, browsing activity, credentials, page contents, analytics or other data to the developer or a separate service.</p>
     <h2>Chrome permissions</h2>
