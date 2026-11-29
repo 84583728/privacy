@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="extension-policy-author" content="xiao_weblang_f6r">  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Web Language Simulator Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; background: #eff4ff; color: #172c50; font: 16px/1.65 system-ui, sans-serif; }
+    body { margin: 0; padding: 32px 16px; }
+    main { max-width: 44rem; margin: auto; padding: clamp(24px, 5vw, 56px); background: #fff; border: 1px solid #d8e2f5; border-radius: 16px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 6vw, 2.5rem); line-height: 1.15; }
+    h2 { font-size: 1.18rem; margin: 1.65rem 0 .25rem; }
+    p { margin: .6rem 0; }
+    .date { color: #4d6382; }
+    a { color: #214ea5; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Web Language Simulator Privacy Policy</h1>
+    <p class="date">Effective November 29, 2026</p>
+    <p>Web Language Simulator changes the language preference exposed to web pages in a Chrome tab. If you enable all-websites mode, it applies the same preference to supported HTTP and HTTPS pages in Chrome.</p>
+    <h2>What the extension stores</h2>
+    <p>Chrome stores your most recently selected language and any active all-websites language preference in local extension storage. While a tab-specific setting is active, Chrome stores its tab identifier, selected language, and script registration identifier in session storage. Chrome also maintains the script registration and temporary network rule needed to apply the all-websites preference.</p>
+    <h2>What websites receive</h2>
+    <p>Sites in the selected scope can read the specified language through browser JavaScript APIs. When an applicable HTTP request is sent, the destination website receives the chosen language and language fallbacks in the standard Accept-Language header. This is how the extension tells the website which language you prefer. The extension sends no language settings, browsing activity, credentials, page contents, analytics or other data to the developer or a separate service.</p>
+    <h2>Chrome permissions</h2>
+    <ul>
+      <li><strong>Storage:</strong> Remembers the preferred language and tracks active settings locally.</li>
+      <li><strong>Debugger:</strong> Applies the language to the selected tab's page scripts and requests when you choose single-tab mode.</li>
+      <li><strong>Declarative network requests with host access:</strong> Sets the Accept-Language header on eligible requests from tabs when all-websites mode is enabled and the destination has permission.</li>
+      <li><strong>Optional website access, scripting and user scripts:</strong> Requested when you choose all-websites mode. These let the extension update language APIs in open pages and start the language script before the page's own scripts on new loads. The extension releases broad website access when all-websites mode is turned off.</li>
+    </ul>
+    <h2>Retention and deletion</h2>
+    <p>Closing a tab clears that tab's active setting. Restore defaults clears the active setting for the relevant scope. Your last selected language remains stored locally until you change it or uninstall the extension. Uninstalling removes the extension's stored settings from this Chrome profile.</p>
+    <h2>Support</h2>
+    <p>Support links open Gmail only when you click them. If you send a message, your email provider and the recipient handle the information you include. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> for Gmail. For privacy questions or requests concerning support correspondence, email <a href="mailto:e@shiplang.com">e@shiplang.com</a>.</p>
+  </main>
+</body>
+</html>
