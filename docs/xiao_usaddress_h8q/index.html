@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="extension-policy-author" content="xiao_usaddress_h8q">  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Random US Address Generator</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; color: #172d4e; background: #eef3fa; }
+    body { margin: 0; padding: clamp(16px, 5vw, 60px); }
+    main { max-width: 710px; margin: auto; padding: clamp(20px, 5vw, 52px); background: white; border-radius: 18px; }
+    h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); line-height: 1.18; }
+    h2 { margin: 28px 0 7px; font-size: 19px; }
+    p { margin: 0 0 14px; }
+    li + li { margin-top: 10px; }
+    a { color: #1d4c8c; overflow-wrap: anywhere; }
+    .date { color: #485b74; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy policy for Random US Address Generator</h1>
+      <p class="date">Effective December 2, 2026</p>
+    </header>
+
+    <p>Random US Address Generator retrieves and displays a random U.S. street address for the state or district selected in the extension popup. It lets users copy individual address fields or the complete address.</p>
+
+    <h2>Data sent when you request an address</h2>
+    <ul>
+      <li>The extension sends the selected state or district code to the address lookup service at <code>shiplang.com</code>. California is selected when the popup first opens. If a request fails, the extension retries while the popup stays open.</li>
+      <li>The extension sends the street, city, state, and ZIP code when available from the lookup result to the U.S. Census Bureau’s geocoding service to match the county and ZIP code. The address comes from the lookup service. The extension does not ask for your home address or device location. See the <a href="https://www.census.gov/about/policies/privacy/privacy-policy.html">Census Bureau online privacy policy</a>.</li>
+      <li>Both services may receive the IP address and standard connection information associated with the request. The extension sends the requests over HTTPS without cookies or account credentials. The service operators control the retention of their server logs.</li>
+    </ul>
+
+    <h2>Browser permissions</h2>
+    <p>Access to <code>shiplang.com</code> is used for address retrieval. Access to <code>geocoding.geo.census.gov</code> is used for the county and ZIP lookup. The extension does not read open tabs, browsing history, website content, or the clipboard. Selecting a copy button writes only the chosen address text to the clipboard.</p>
+
+    <h2>Storage and retention</h2>
+    <p>The extension has no accounts, analytics, or persistent address history. The address and state selection are held in memory while the popup is open. Closing the popup clears them from the extension. If you copy an address, your operating system or clipboard manager controls how long it remains in the clipboard.</p>
+    <p>The extension does not sell data or use the requests for advertising, credit decisions, or user profiling. Any use of user data complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or requests relating to data this extension handles, contact <a href="mailto:e@shiplang.com">e@shiplang.com</a>. The extension does not keep a personal history to delete on your behalf.</p>
+  </main>
+</body>
+</html>
